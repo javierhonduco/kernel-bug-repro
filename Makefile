@@ -44,7 +44,7 @@ repro.skel.h: repro.bpf.o
 	$(BPFTOOL) gen skeleton $< > $@
 
 repro: repro.c repro.skel.h
-	$(CC) -g -O2 -Wall $(LIBBPF_CFLAGS) $< $(LIBBPF_LDFLAGS) -o $@
+	$(CLANG) -g -O2 -Wall $(LIBBPF_CFLAGS) $< $(LIBBPF_LDFLAGS) -o $@
 
 clean:
 	rm -f repro repro.bpf.o repro.skel.h vmlinux.h
