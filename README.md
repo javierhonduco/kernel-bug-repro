@@ -2,6 +2,10 @@
 
 If your kernel doesn't have https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=876673364161da50eed6b472d746ef88242b2368, which this repros. See https://nvd.nist.gov/vuln/detail/cve-2023-52447.
 
+## Red Hat 8 fix
+
+RedHat just confirmed this is now fixed in RHEL 8 (kernel-4.18.0-553.126.1.el8_10) https://access.redhat.com/errata/RHSA-2026:21706
+
 ## Building and running
 
 ### Docker
